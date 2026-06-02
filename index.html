@@ -14,25 +14,94 @@
 </head>
 
 <body>
-    <div class="container mx-auto mt-3">
+    <div class="container mx-auto mt-3 d-flex justify-content-center align-items-center flex-column">
         <div class="row">
             <div class="col-12 mx-auto my-3">
                 <input type="number" width="100%" height="100" id="display" class="form-control text-end rounded-4 pt-4"
                     disabed>
             </div>
         </div>
-    </div>
-    <div class="row gap-2 d-flex align-items-center justify-content-end me-3">
-        <div class="col-2 border rounded-5 text-center ">
-            <p class="m-0 py-1"><i class="fa-solid fa-clock-rotate-left"></i></p>
-        </div>
-        <div class="col-2 border rounded-5 text-center">
-            <p class="m-0 py-1">DEL</p>
-        </div>
-        <div class="col-2 border rounded-5 text-center">
-            <p class="m-0 py-1">AC</p>
+
+        <!-- control buttons -->
+        <div class="row gap-1 d-flex align-items-center justify-content-around me-2 text-center">
+            <div class="col-2 text-center">
+                <button class="m-0 py-3 border rounded-4 px-4 btn" onclick="historybtn()" id="cntrbtn"><i
+                        class="fa-solid fa-clock-rotate-left px-1"></i></button>
+            </div>
+            <div class="col-2 text-center">
+                <button class="m-0 py-3 border rounded-4 px-4 btn" onclick="delbtn()" id="cntrbtn">DEL</button>
+
+            </div>
+            <div class="col-2 text-center">
+                <button class="m-0 py-3 border rounded-4 px-4 btn" onclick="acbtn()" id="cntrbtn">AC</button>
+            </div>
+            <div class="col-2 text-center">
+                <button class="m-0 py-3 border rounded-4 px-4 btn" onclick="modulobtn()" id="operationalsym">%</button>
+            </div>
+
         </div>
 
+        <!-- number buttons -->
+        <div class="row mt-3 gap-1 d-flex align-items-center justify-content-around me-2 text-center">
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(7)">7</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(8)">8</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(9)">9</button>
+            </div>
+            <div class="col-2">
+                <button id="operationalsym" class="m-0 py-3 border rounded-4 px-4 btn" onclick="dividebtn()">/</button>
+            </div>
+        </div>
+
+        <div class="row mt-3 gap-1 d-flex align-items-center justify-content-around me-2 text-center">
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(4)">4</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(5)">5</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(6)">6</button>
+            </div>
+            <div class="col-2">
+                <button id="operationalsym" class="m-0 py-3 border rounded-4 px-4 btn" onclick="timesbtn()">x</button>
+            </div>
+        </div>
+
+        <div class="row mt-3  gap-1 d-flex align-items-center justify-content-around me-2 text-center">
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(1)">1</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(2)">2</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(3)">3</button>
+            </div>
+            <div class="col-2">
+                <button id="operationalsym" class="m-0 py-3 border rounded-4 px-4 btn" onclick="minusbtn()">-</button>
+            </div>
+        </div>
+
+        <div class="row mt-3 gap-1 d-flex align-items-center justify-content-around me-2 text-center">
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber(0)">0</button>
+            </div>
+            <div class="col-2">
+                <button id="numbtn" class="m-0 py-3 border rounded-4 px-4 btn" onclick="inputNumber()">.</button>
+            </div>
+            <div class="col-2">
+                <button id="operationalsym" class="m-0 py-3 border rounded-4 px-4 btn" onclick="equal()">=</button>
+            </div>
+            <div class="col-2">
+                <button id="operationalsym" class="m-0 py-3 border rounded-4 px-4 btn"
+                    onclick="additionbtn()">+</button>
+            </div>
+        </div>
     </div>
 
     <script src="index.js"></script>
