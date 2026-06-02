@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+    
+}
+#display{
+    background: #FFEBEB;
+    border:1px solid #FF9393;
+    font-size: 2em;
+}
