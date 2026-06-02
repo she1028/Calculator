@@ -1,47 +1,86 @@
 :root {
- --color1: #FF6969;
- --color2: #F99696;
- --color3: #FFCBCB;
-
+    --color1: #FF6969;
+    --color2: #F99696;
+    --color3: #ffc1c1;
 }
 
-*{
+* {
     box-sizing: border-box;
-    
 }
-#display{
+
+#display {
     background: #FFEBEB;
-    border:1px solid #FF9393;
+    border: 1px solid #FF9393;
     font-size: 2em;
 }
-body{
+
+body {
     overflow-x: hidden;
 }
 
-/* button hover effects */
-#cntrbtn:hover {
-    background-color: #ffa1a1;
-    color: white;
-
+/* control buttons */
+button.cntrbtn:hover {
+    transition: all 0.5s ease;
+    background-color: #FF6969 !important;
+    color: #ffffff !important;
 }
-#cntrbtn{
+
+button.cntrbtn:active {
+    transform: translateY(5px);
+    box-shadow: 0 0 #FF9393;
+    transition: all 0.1s ease;
+    background-color: #FF6969 !important;
+    color: #ffffff !important;
+}
+
+button.cntrbtn {
     background-color: #FF6969;
     color: white;
-     box-shadow: 0px 4px 5px rgb(220, 68, 68);
-
-
+    box-shadow: 2px 4px 3px rgb(241, 146, 146);
 }
-#numbtn{
+
+
+/* number buttons */
+button.numbtn {
     width: 4.5em;
     background-color: var(--color3);
     color: white;
-     box-shadow: 0px 4px 8px rgb(225, 106, 106);
+    box-shadow: 0px 4px 8px rgb(225, 106, 106);
+    font-weight: 800;
 }
 
-#operationalsym{
+button.numbtn:hover {
+    transition: all 0.5s ease;
+    background-color: var(--color3) !important;
+    color: #ffffff !important;
+}
+
+button.numbtn:active {
+    transform: translateY(5px);
+    box-shadow: 0 0 #FF9393;
+    transition: all 0.1s ease;
+    background-color: var(--color3) !important;
+    color: #ffffff !important;
+}
+
+/* operational buttons */
+button.operationalsym {
     width: 4.5em;
     background-color: var(--color2);
-     box-shadow: 0px 4px 5px rgb(231, 80, 80);
+    box-shadow: 0px 4px 5px rgb(231, 80, 80);
     color: white;
+}
 
+button.operationalsym:hover {
+    transition: all 0.5s ease;
+    background-color: var(--color2) !important;
+    color: #ffffff !important;
+}
+
+button.operationalsym:active {
+    transform: translateY(5px);
+    box-shadow: 0 0 #FF9393;
+    transition: all 0.1s ease;
+    background-color: var(--color2) !important;
+    color: #ffffff !important;
 }
